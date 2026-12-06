@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bio Oliva · Cosméticos artesanais à base de oliva</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<meta name="description" content="Bio Oliva: cosméticos artesanais à base de oliva, feitos à mão em pequenos lotes.">
+<meta name="theme-color" content="#4F5D2F">
+</head>
+<body>
+
+<div class="disclaimer">Protótipo de layout Bio Oliva para a Nuvemshop (tema Ipanema). Imagens são ilustrações provisórias; preços, depoimentos e números são exemplos.</div>
+
+<!-- Navegação do protótipo -->
+<div class="proto">
+  <span>Ver página:</span>
+  <a href="#home" data-p="home" class="on">Home</a>
+  <a href="#categoria" data-p="categoria">Categoria</a>
+  <a href="#produto" data-p="produto">Produto</a>
+  <a href="#banners" data-p="banners">Banners</a>
+</div>
+
+<div class="ann">
+  <div class="on">🌿 FRETE GRÁTIS acima de <b>R$ 199</b> para todo o Brasil</div>
+  <div><b>10% OFF</b> pagando no Pix</div>
+  <div>Primeira compra? Use o cupom <b>BEMVINDA10</b></div>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <button class="burger icons" aria-label="Menu"><svg viewBox="0 0 24 24" style="width:26px;stroke:var(--oliva);fill:none;stroke-width:1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <a href="#home" class="logo" data-go="home">
+      <img src="assets/img/logo-mark.svg" width="38" height="38" alt="">
+      <div>Bio Oliva<small>COSMÉTICOS ARTESANAIS</small></div>
+    </a>
+    <nav class="menu">
+      <a href="#categoria" data-go="categoria" data-cat="rosto">Rosto</a>
+      <a href="#categoria" data-go="categoria" data-cat="banho">Banho</a>
+      <a href="#categoria" data-go="categoria" data-cat="corpo">Corpo</a>
+      <a href="#categoria" data-go="categoria" data-cat="casa">Casa e aromas</a>
+      <a href="#categoria" data-go="categoria" data-cat="kits">Kits e presentes</a>
+      <a href="#categoria" data-go="categoria" data-cat="ofertas" class="hot">Ofertas</a>
+      <a href="#home" data-go="home" data-anchor="historia">Nossa história</a>
+    </nav>
+    <div class="icons">
+      <button aria-label="Buscar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+      <button aria-label="Conta"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></button>
+      <button aria-label="Sacola" id="openCart"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg><span class="badge" id="cartCount">0</span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ======================= HOME ======================= -->
+<main class="page on" id="home">
+
+  <section class="hero" id="hero">
+    <div class="slide on" data-art="hero1">
+      <div class="art"></div>
+      <div class="wrap"><div class="txt">
+        <div class="eyebrow">Feito à mão em pequenos lotes</div>
+        <h1>Cuidado que nasce da oliva</h1>
+        <p>Cosméticos artesanais, feitos à mão em pequenos lotes, para a sua pele respirar.</p>
+        <a class="btn btn-terra" href="#categoria" data-go="categoria" data-cat="banho">Conheça a coleção →</a>
+      </div></div>
+    </div>
+    <div class="slide" data-art="hero2">
+      <div class="art"></div>
+      <div class="wrap"><div class="txt">
+        <div class="eyebrow">Rotina facial</div>
+        <h1>Sua rotina facial em 3 passos</h1>
+        <p>Espuma, tônico e sabonete facial: pele limpa, equilibrada e luminosa.</p>
+        <a class="btn btn-terra" href="#categoria" data-go="categoria" data-cat="rosto">Montar minha rotina →</a>
+      </div></div>
+    </div>
+    <div class="slide" data-art="hero3">
+      <div class="art"></div>
+      <div class="wrap"><div class="txt">
+        <div class="eyebrow">Presentes que abraçam</div>
+        <h1>Kits com até 20% OFF</h1>
+        <p>Presentes prontos, embalados com carinho. Para você ou para quem você ama.</p>
+        <a class="btn btn-terra" href="#categoria" data-go="categoria" data-cat="kits">Ver kits →</a>
+      </div></div>
+    </div>
+    <button class="hero-arrow l" data-dir="-1">‹</button>
+    <button class="hero-arrow r" data-dir="1">›</button>
+    <div class="dots"></div>
+  </section>
+
+  <section class="selos">
+    <div class="wrap">
+      <div class="selo"><div class="ic"><svg viewBox="0 0 24 24"><path d="M7 11V6a2 2 0 014 0v4M11 10V4a2 2 0 014 0v6M15 10V6a2 2 0 014 0v7a7 7 0 01-7 7h-1a7 7 0 01-6-3.5L3 13a2 2 0 013-2.5l1 1"/></svg></div><div><b>Feito à mão</b><span>Pequenos lotes, cura no tempo certo</span></div></div>
+      <div class="selo"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 19c3-9 8-13 15-15-2 8-7 13-15 15z"/><path d="M5 19c3-4 6-7 10-10"/></svg></div><div><b>Base de azeite de oliva</b><span>Ingredientes naturais e vegetais</span></div></div>
+      <div class="selo"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg></div><div><b>Suave com a pele</b><span>Pensado para peles sensíveis</span></div></div>
+      <div class="selo"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><div><b>Frete grátis</b><span>Acima de R$ 199 para todo o Brasil</span></div></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head"><div class="eyebrow">Compre por categoria</div><h2>O que sua pele pede hoje?</h2><p>Escolha pelo momento do seu dia: do primeiro gesto da manhã ao banho que encerra a noite.</p></div>
+      <div class="cats" id="cats"></div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><div class="eyebrow">Mais amados</div><h2>Os queridinhos de quem já provou</h2><p>Os produtos que nossas clientes compram de novo, e de novo.</p></div>
+      <div class="carousel" id="carMais"></div>
+      <div class="car-nav"><button data-car="carMais" data-d="-1">←</button><button data-car="carMais" data-d="1">→</button></div>
+    </div>
+  </section>
+
+  <section class="sec heroi">
+    <div class="wrap">
+      <div class="pic" data-ph="creme" data-bg="warm"></div>
+      <div>
+        <div class="eyebrow" style="color:var(--azeitona)">Nosso clássico</div>
+        <h2>Maciez que você sente no primeiro toque</h2>
+        <p>O Creme Hidratante para Mãos e Pés junta azeite de oliva e manteigas vegetais para devolver o conforto a mãos ressecadas e pés cansados. Absorve rápido e não deixa a pele pegajosa.</p>
+        <ul><li>Hidratação que dura o dia todo</li><li>Suaviza calcanhares e cutículas</li><li>Perfume suave que acalma</li></ul>
+        <div class="price" style="margin-bottom:22px"><del>R$ 59,90</del><strong>R$ 49,90</strong><span class="pix">R$ 44,91 no Pix · ou 3x de R$ 16,63</span></div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn btn-terra" data-add="creme">Quero o meu</button>
+          <a class="btn btn-line" style="color:var(--azeitona)" href="#produto" data-go="produto">Ver detalhes</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap duo">
+      <a class="bn" href="#categoria" data-go="categoria" data-cat="banho"><div class="art" data-art="banho"></div><div class="t"><div class="eyebrow">Banho</div><h3>Ritual do Banho</h3><span class="btn btn-terra">Escolher aroma →</span></div></a>
+      <a class="bn" href="#categoria" data-go="categoria" data-cat="casa"><div class="art" data-art="casa"></div><div class="t"><div class="eyebrow">Casa e aromas</div><h3>Casa Perfumada</h3><span class="btn btn-terra">Ver difusores →</span></div></a>
+    </div>
+  </section>
+
+  <section class="sec oliva" id="historia" style="padding-top:20px">
+    <div class="wrap">
+      <div class="pic" data-art="oliveira"></div>
+      <div>
+        <div class="eyebrow">Por que oliva</div>
+        <h2>O segredo está na oliva</h2>
+        <p>O azeite de oliva é rico em antioxidantes e ácidos graxos que ajudam a manter a hidratação natural da pele. A gente junta isso a ervas, óleos vegetais e muita paciência.</p>
+        <p>Cada lote é feito à mão e curado no tempo certo, do jeito que se fazia em casa. Sem pressa, sem atalhos, com respeito à sua pele e à natureza.</p>
+        <div class="nums"><div><b>100%</b><span>feito à mão</span></div><div><b>40 dias</b><span>de cura dos sabonetes</span></div><div><b>+5 mil</b><span>clientes felizes</span></div></div>
+        <a class="btn btn-oliva" href="#home">Conheça nossa história</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><div class="eyebrow">Kits e presentes</div><h2>Presentes que abraçam</h2><p>Combinações pensadas para cada momento, com até 20% de desconto em relação aos itens separados.</p></div>
+      <div class="grid" id="gridKits"></div>
+    </div>
+  </section>
+
+  <section class="sec depo">
+    <div class="wrap">
+      <div class="sec-head"><div class="eyebrow">Quem usa, conta</div><h2>Pele feliz, cliente de volta</h2></div>
+      <div class="depos">
+        <div class="dp"><div class="stars">★★★★★</div><p>“Minha pele é muito sensível e esse foi o primeiro sabonete que não ressecou. O cheirinho de lavanda fica no banheiro o dia todo.”</p><div class="who"><div class="av" style="background:#6B7B3A">M</div><div><b>Mariana, 28 anos</b><span>São Paulo · Sabonete Oliva & Lavanda</span></div></div></div>
+        <div class="dp"><div class="stars">★★★★★</div><p>“Uso o creme nas mãos e nos pés toda noite. Meus calcanhares nunca estiveram tão macios. Já comprei para minhas irmãs.”</p><div class="who"><div class="av" style="background:#B5643C">R</div><div><b>Rosa, 63 anos</b><span>Belo Horizonte · Creme Mãos e Pés</span></div></div></div>
+        <div class="dp"><div class="stars">★★★★★</div><p>“Dei o kit de presente para minha mãe e acabei comprando um para mim. A embalagem é linda e tudo tem cara de feito com carinho.”</p><div class="who"><div class="av" style="background:#C8963E">J</div><div><b>Juliana, 41 anos</b><span>Curitiba · Kit Ritual do Banho</span></div></div></div>
+      </div>
+      <p class="note">Depoimentos ilustrativos. Na loja real entram somente avaliações verdadeiras de clientes.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="timer">
+        <div>
+          <div class="eyebrow">Oferta por tempo limitado</div>
+          <h2>Só até domingo: 15% OFF em todo o site</h2>
+          <p style="opacity:.9;margin-bottom:24px">Aproveite para renovar sua rotina ou garantir aquele presente especial.</p>
+          <a class="btn btn-terra" href="#categoria" data-go="categoria" data-cat="ofertas">Aproveitar agora →</a>
+        </div>
+        <div class="clock" id="clock"><div><b>02</b><span>dias</span></div><div><b>14</b><span>horas</span></div><div><b>36</b><span>min</span></div><div><b>20</b><span>seg</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:20px">
+    <div class="wrap">
+      <div class="sec-head"><div class="eyebrow">Dúvidas</div><h2>Perguntas frequentes</h2></div>
+      <div class="faq">
+        <div class="fq"><button>Os produtos servem para pele sensível?<i>+</i></button><div class="ans"><p>Sim. Nossas fórmulas usam base de azeite de oliva e óleos vegetais, sem ingredientes agressivos. Para peles muito reativas, recomendamos a linha Oliva Pura, sem fragrância adicionada.</p></div></div>
+        <div class="fq"><button>Quanto tempo dura um sabonete?<i>+</i></button><div class="ans"><p>Usado diariamente por uma pessoa, um sabonete de 100 g dura em média 4 a 6 semanas. Deixe-o numa saboneteira que escorra a água para render mais.</p></div></div>
+        <div class="fq"><button>Como guardar produtos naturais?<i>+</i></button><div class="ans"><p>Em local fresco, longe do sol direto e da umidade. Por serem naturais, podem ter pequenas variações de cor e aroma entre lotes, o que é sinal de produção artesanal.</p></div></div>
+        <div class="fq"><button>Qual o prazo de entrega?<i>+</i></button><div class="ans"><p>Postamos em até 2 dias úteis. O prazo de entrega aparece no carrinho assim que você informa seu CEP.</p></div></div>
+        <div class="fq"><button>Posso trocar ou devolver?<i>+</i></button><div class="ans"><p>Sim. Você tem até 7 dias após o recebimento para solicitar troca ou devolução, conforme o Código de Defesa do Consumidor.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="news">
+        <div class="eyebrow" style="color:var(--azeitona)">Clube Bio Oliva</div>
+        <h2>Ganhe 10% na sua primeira compra</h2>
+        <p style="color:#5d4f3c">E receba dicas de autocuidado, lançamentos e ofertas só para assinantes.</p>
+        <form onsubmit="event.preventDefault();toast('Cupom BEMVINDA10 enviado para o seu e-mail 🌿')"><input type="email" placeholder="Seu melhor e-mail" required><button class="btn btn-terra">Quero meu desconto</button></form>
+        <small>Sem spam. Você pode sair quando quiser.</small>
+      </div>
+      <div class="sec-head" style="margin:60px auto 0"><div class="eyebrow">@biooliva</div><h2 style="font-size:30px">Siga nosso dia a dia no Instagram</h2></div>
+      <div class="insta" id="insta"></div>
+    </div>
+  </section>
+</main>
+
+<!-- ======================= CATEGORIA ======================= -->
+<main class="page" id="categoria">
+  <section class="cat-hero"><div class="art" id="catArt"></div>
+    <div class="wrap t">
+      <div class="crumbs">Início / <span id="catCrumb">Banho</span></div>
+      <h1 id="catTitle">Banho</h1>
+      <p id="catLine">O banho vira o melhor momento do seu dia.</p>
+    </div>
+  </section>
+  <div class="wrap">
+    <div class="subcats" id="subcats"></div>
+    <div class="cat-body">
+      <aside class="filters">
+        <div class="grp"><h5>Tipo de pele</h5><label><input type="checkbox" checked> Todas</label><label><input type="checkbox"> Sensível</label><label><input type="checkbox"> Seca</label><label><input type="checkbox"> Oleosa e mista</label></div>
+        <div class="grp"><h5>Aroma</h5><div class="sw"><span title="Lavanda" style="background:#A99BC7"></span><span title="Alecrim" style="background:#7E9B6A"></span><span title="Capim-limão" style="background:#D6CE6A"></span><span title="Oliva pura" style="background:#B9B27A"></span><span title="Figo" style="background:#8B5A6B"></span></div></div>
+        <div class="grp"><h5>Preço</h5><label><input type="checkbox"> Até R$ 40</label><label><input type="checkbox"> R$ 40 a R$ 80</label><label><input type="checkbox"> R$ 80 a R$ 150</label><label><input type="checkbox"> Acima de R$ 150</label></div>
+        <div class="grp" style="border:0"><h5>Destaques</h5><label><input type="checkbox"> Em oferta</label><label><input type="checkbox"> Frete grátis</label><label><input type="checkbox"> Lançamentos</label></div>
+      </aside>
+      <div>
+        <div class="toolbar"><span id="catCount">6 produtos</span><select><option>Mais vendidos</option><option>Lançamentos</option><option>Menor preço</option><option>Maior preço</option></select></div>
+        <div class="grid" id="catGrid"></div>
+        <div class="pag"><span class="on">1</span><span>2</span><span>→</span></div>
+        <div class="seo"><h3 id="seoT">Sabonetes artesanais de oliva</h3><p id="seoP">Sabonetes artesanais de azeite de oliva, feitos à mão em pequenos lotes e curados por 40 dias. Limpam sem ressecar e deixam a pele macia e perfumada, em aromas como lavanda, alecrim e capim-limão.</p></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- ======================= PRODUTO ======================= -->
+<main class="page" id="produto">
+  <div class="wrap">
+    <div class="pdp">
+      <div class="gal">
+        <div class="thumbs" id="thumbs"></div>
+        <div class="main-ph" id="mainPh"><div class="tags"><span class="tag tag-mel">Mais amado</span><span class="tag tag-terra">-17%</span></div><div class="zoom" id="mainZoom"></div></div>
+      </div>
+      <div class="pinfo">
+        <div class="crumbs">Início / Corpo, mãos e pés / Creme Hidratante</div>
+        <h1>Creme Hidratante para Mãos e Pés</h1>
+        <p class="sub">Azeite de oliva e manteigas vegetais para uma maciez que você sente no primeiro toque.</p>
+        <div class="rate"><span class="stars">★★★★★</span><b>4,9</b><a href="#reviews">128 avaliações</a> · <span>+1.200 vendidos</span></div>
+        <div class="pbox">
+          <div class="pprice"><del>R$ 59,90</del><strong id="pPrice">R$ 49,90</strong><span class="off">Economize R$ 10,00</span></div>
+          <div class="pix-line">💚 <span><b id="pPix">R$ 44,91</b> no Pix (10% OFF)</span></div>
+          <div class="parc" id="pParc">ou 3x de R$ 16,63 sem juros</div>
+          <div class="opt"><h6>Aroma: <span id="aromaName">Oliva & Lavanda</span></h6>
+            <div class="aromas" id="aromas">
+              <button class="on" data-a="Oliva & Lavanda" data-c="#A99BC7"><i style="background:#A99BC7"></i>Lavanda</button>
+              <button data-a="Oliva & Alecrim" data-c="#7E9B6A"><i style="background:#7E9B6A"></i>Alecrim</button>
+              <button data-a="Oliva & Capim-limão" data-c="#D6CE6A"><i style="background:#D6CE6A"></i>Capim-limão</button>
+              <button data-a="Oliva Pura (sem fragrância)" data-c="#E8DDB8"><i style="background:#E8DDB8"></i>Sem fragrância</button>
+            </div>
+          </div>
+          <div class="opt"><h6>Tamanho: <span id="sizeName">120 g</span></h6>
+            <div class="aromas sizes" id="sizes"><button data-s="60 g" data-p="32.90" data-o="39.90">60 g</button><button class="on" data-s="120 g" data-p="49.90" data-o="59.90">120 g</button><button data-s="250 g" data-p="84.90" data-o="99.90">250 g</button></div>
+          </div>
+          <div class="buy">
+            <div class="qty"><button data-q="-1">−</button><input id="qty" value="1" readonly><button data-q="1">+</button></div>
+            <button class="btn btn-terra" data-add="creme" id="buyBtn">Quero o meu</button>
+          </div>
+          <div class="stock">Restam só 7 unidades deste lote</div>
+          <div class="frete"><input placeholder="Calcule o frete: seu CEP" maxlength="9"><button id="calcFrete">OK</button></div>
+          <div class="frete-res" id="freteRes">🚚 Entrega econômica: R$ 18,90 · 5 a 8 dias úteis<br>⚡ Expressa: R$ 29,90 · 2 a 3 dias úteis<br><b style="color:var(--terracota)">Faltam R$ 149,10 para frete grátis.</b></div>
+          <div class="garant">
+            <div><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg>Compra 100% segura</div>
+            <div><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0114-5l2 2M20 12a8 8 0 01-14 5l-2-2"/><path d="M20 4v5h-5M4 20v-5h5"/></svg>Troca fácil em até 7 dias</div>
+            <div><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Frete grátis acima de R$ 199</div>
+          </div>
+        </div>
+        <div class="acc">
+          <div class="fq on"><button>Benefícios<i>+</i></button><div class="ans"><ul><li>Hidratação prolongada, do primeiro toque ao fim do dia</li><li>Ajuda a suavizar calcanhares, cotovelos e cutículas</li><li>Toque seco: absorve rápido e não deixa a pele pegajosa</li><li>Perfume suave que acalma e relaxa</li></ul></div></div>
+          <div class="fq"><button>Como usar<i>+</i></button><div class="ans"><ul><li>Aplique nas mãos e pés limpos, massageando até absorver.</li><li>Ritual noturno: use uma camada generosa e calce meias de algodão para um tratamento intensivo.</li></ul></div></div>
+          <div class="fq"><button>Ingredientes<i>+</i></button><div class="ans"><ul><li>Azeite de oliva extravirgem, manteiga de karité, manteiga de cacau, cera vegetal, óleo essencial do aroma escolhido.</li><li><i>Lista ilustrativa: na loja entra a composição real do rótulo.</i></li></ul></div></div>
+          <div class="fq"><button>Para quem é<i>+</i></button><div class="ans"><ul><li>Para todas as idades e tipos de pele, inclusive as mais secas. A versão sem fragrância é indicada para peles sensíveis.</li></ul></div></div>
+        </div>
+      </div>
+    </div>
+
+    <section class="junto">
+      <div class="eyebrow" style="color:var(--terracota)">Compre junto e economize 10%</div>
+      <h2>Ritual completo de maciez</h2>
+      <p style="color:#6f6252">Marque os itens e veja o total atualizar na hora.</p>
+      <div class="jrow" id="jrow">
+        <label class="jitem on"><input type="checkbox" checked disabled data-j="49.90"><div class="p" data-ph="creme" data-bg="warm"></div><div><b>Creme Mãos e Pés</b><span>R$ 49,90</span></div></label>
+        <span class="jplus">+</span>
+        <label class="jitem on"><input type="checkbox" checked data-j="29.90"><div class="p" data-ph="soap" data-bg="lav"></div><div><b>Sabonete Oliva & Lavanda</b><span>R$ 29,90</span></div></label>
+        <span class="jplus">+</span>
+        <label class="jitem"><input type="checkbox" data-j="89.90"><div class="p" data-ph="diffuser" data-bg="warm"></div><div><b>Difusor Oliveira & Figo</b><span>R$ 89,90</span></div></label>
+        <div class="jtot"><del id="jOld">R$ 79,80</del><strong id="jNew">R$ 71,82</strong><span class="save" id="jSave">Você economiza R$ 7,98</span><br><button class="btn btn-terra" style="margin-top:12px" id="jBtn">Levar o ritual</button></div>
+      </div>
+    </section>
+
+    <section class="revs" id="reviews">
+      <div class="rsum"><b>4,9</b><div class="stars" style="font-size:20px;margin:8px 0">★★★★★</div><p style="font-size:14px;color:#6f6252;margin-bottom:16px">128 avaliações</p>
+        <div class="bar">5★<i><em style="width:91%"></em></i>116</div><div class="bar">4★<i><em style="width:7%"></em></i>9</div><div class="bar">3★<i><em style="width:2%"></em></i>3</div><div class="bar">2★<i><em style="width:0"></em></i>0</div><div class="bar">1★<i><em style="width:0"></em></i>0</div>
+        <button class="btn btn-line" style="color:var(--azeitona);margin-top:18px;width:100%;justify-content:center">Escrever avaliação</button>
+      </div>
+      <div>
+        <h2 style="color:var(--azeitona);font-size:30px;margin-bottom:20px">O que dizem as clientes</h2>
+        <div class="rv"><div class="h"><span><b>Rosa M.</b> · 63 anos</span><span class="ok">✓ Compra verificada</span></div><div class="stars">★★★★★</div><p>Meus calcanhares rachavam todo inverno. Em duas semanas usando à noite com meia, a diferença foi enorme.</p></div>
+        <div class="rv"><div class="h"><span><b>Beatriz L.</b> · 24 anos</span><span class="ok">✓ Compra verificada</span></div><div class="stars">★★★★★</div><p>Uso no trabalho várias vezes ao dia. Não deixa a mão oleosa no teclado e o cheiro de lavanda é delicioso.</p></div>
+        <div class="rv"><div class="h"><span><b>Cláudia S.</b> · 47 anos</span><span class="ok">✓ Compra verificada</span></div><div class="stars">★★★★☆</div><p>Textura ótima e rende bastante. Só queria uma versão maior, e descobri que tem a de 250 g!</p></div>
+        <p class="note" style="text-align:left">Avaliações ilustrativas. Na loja, vêm do app de avaliações.</p>
+      </div>
+    </section>
+
+    <section style="margin-bottom:40px">
+      <div class="sec-head"><div class="eyebrow" style="color:var(--azeitona)">Você também vai amar</div><h2 style="color:var(--azeitona)">Combina com seu ritual</h2></div>
+      <div class="grid" id="gridRel"></div>
+    </section>
+  </div>
+  <div class="sticky-buy" id="stickyBuy"><div><small style="color:#6f6252">Creme Mãos e Pés</small><br><strong>R$ 49,90</strong></div><button class="btn btn-terra" style="flex:1;justify-content:center" data-add="creme">Quero o meu</button></div>
+</main>
+
+<!-- ======================= BANNERS ======================= -->
+<main class="page" id="banners">
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head"><div class="eyebrow">Kit de banners</div><h2>Todos os banners da loja</h2><p>14 banners: slideshow da home, banners duplos, topo de cada categoria e campanhas sazonais. As artes aqui são ilustrações; na loja entram fotos reais ou geradas no mesmo estilo.</p></div>
+      <div class="bgal" id="bgal"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="logo"><img src="assets/img/logo-mark-light.svg" width="38" height="38" alt=""><div>Bio Oliva<small>COSMÉTICOS ARTESANAIS</small></div></div>
+        <p>Cosméticos artesanais à base de oliva, feitos à mão em pequenos lotes, para cuidar de você e da sua casa com o que a natureza tem de melhor.</p>
+        <div class="soc"><span>IG</span><span>FB</span><span>TT</span><span>WA</span></div>
+      </div>
+      <div><h4>Loja</h4><ul><li>Rosto</li><li>Banho</li><li>Corpo, mãos e pés</li><li>Casa e aromas</li><li>Kits e presentes</li><li>Ofertas</li></ul></div>
+      <div><h4>Ajuda</h4><ul><li>Trocas e devoluções</li><li>Entregas</li><li>Perguntas frequentes</li><li>Nossa história</li><li>Contato</li></ul></div>
+      <div><h4>Atendimento</h4><ul><li>WhatsApp: (00) 00000-0000</li><li>contato@biooliva.com.br</li><li>Seg a sex, 9h às 18h</li></ul>
+        <h4 style="margin-top:22px">Pagamento</h4><div class="pay"><span>Pix</span><span>Visa</span><span>Master</span><span>Elo</span><span>Boleto</span></div></div>
+    </div>
+    <div class="legal"><span>© 2026 Bio Oliva · CNPJ 00.000.000/0001-00 · Endereço [preencher]</span><span>Loja na Nuvemshop · Site seguro</span></div>
+  </div>
+</footer>
+
+<!-- Carrinho lateral -->
+<div class="shade" id="shade"></div>
+<aside class="drawer" id="drawer">
+  <div class="dr-h"><h3>Sua sacola</h3><button id="closeCart">×</button></div>
+  <div class="ship"><p id="shipTxt">Faltam <b>R$ 199,00</b> para você ganhar <b>frete grátis</b></p><div class="track"><i id="shipBar" style="width:0"></i></div></div>
+  <div class="dr-items" id="drItems"><p style="color:#7b7366;text-align:center;margin-top:40px">Sua sacola está vazia. Que tal começar pelos mais amados?</p></div>
+  <div class="dr-rec"><h5>Complete seu ritual</h5><div class="mini"><div class="p" data-ph="soap" data-bg="ros"></div><div><b>Sabonete Oliva & Alecrim</b><br>R$ 29,90</div><button data-add="alecrim">+ Adicionar</button></div></div>
+  <div class="dr-f"><div class="row"><span>Subtotal</span><b id="drTotal">R$ 0,00</b></div><button class="btn btn-terra">Finalizar compra</button><p style="font-size:12.5px;color:#7b7366;text-align:center;margin-top:10px">10% OFF no Pix aplicado no checkout</p></div>
+</aside>
+
+<!-- Pop-up de boas-vindas -->
+<div class="pop" id="pop"><div class="box"><div class="pic" data-art="pop"></div><div class="t"><button class="x" id="popX">×</button><div class="eyebrow">Seja bem-vinda</div><h3>Ganhe <em>10% OFF</em> na sua primeira compra</h3><p style="color:#5d564a">Deixe seu e-mail e receba o cupom agora, junto com dicas de autocuidado.</p><input type="email" placeholder="Seu melhor e-mail"><button class="btn btn-terra" id="popOk">Quero meu cupom</button><p style="font-size:12px;color:#8b8374;margin-top:10px;text-align:center">Aparece 8 segundos após a entrada, uma vez por visitante.</p></div></div></div>
+<div class="toast" id="toast"></div>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
